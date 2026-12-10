@@ -254,12 +254,9 @@ flowchart LR
   <img height="170" src="https://streak-stats.demolab.com?user=deefrissdoloks&hide_border=true&background=0B1120&ring=60A5FA&fire=38BDF8&currStreakLabel=60A5FA&currStreakNum=E2E8F0&sideLabels=CBD5E1&sideNums=E2E8F0&dates=94A3B8" alt="GitHub streak" />
 </p>
 
-<!-- Snake animation: aktifkan setelah menambahkan workflow snake.yml dan menjalankannya sekali
 <p align="center">
   <img src="https://raw.githubusercontent.com/deefrissdoloks/deefrissdoloks/output/github-snake-dark.svg" width="100%" alt="Contribution snake" />
 </p>
--->
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1120,50:2563EB,100:0B1120&height=2" width="100%" alt="" />
 
 <!-- ═══════════════════════ GOAL & CONNECT ═══════════════════════ -->
