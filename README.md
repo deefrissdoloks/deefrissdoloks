@@ -1,6 +1,6 @@
 <!-- ═══════════════════════ HERO ═══════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,40:0B1120,75:172554,100:2563EB&height=260&section=header&text=Defris%20Doloksaribu&fontSize=52&fontColor=E2E8F0&fontAlignY=40&desc=DevOps%20%C2%B7%20Linux%20%C2%B7%20Computer%20Networking&descSize=18&descColor=93C5FD&descAlignY=62&animation=twinkling" width="100%" alt="Defris Doloksaribu" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:172554,100:2563EB&height=260&section=header&text=Defris%20Doloksaribu&fontSize=52&fontColor=E2E8F0&fontAlignY=38&desc=DevOps%20%C2%B7%20Computer%20Networking&descSize=18&descColor=93C5FD&descAlignY=58&animation=fadeIn" width="100%" alt="Defris Doloksaribu" />
 </p>
 
 <p align="center">
@@ -26,23 +26,20 @@
 <h2 align="center">◆ &nbsp;01 / ABOUT ME&nbsp; ◆</h2>
 
 <p align="center">
-  Computer Technology diploma student with <b>hands-on experience in CI/CD, Linux, and networking</b>.<br/>
-  I build pipelines that deploy Docker applications and configure WireGuard VPNs<br/>
-  for secure remote access to Linux services.
+  Hi, I'm Defris 👋<br/>
+  I'm a Computer Technology student at Institut Teknologi Del,<br/>
+  and I really enjoy DevOps and computer networking.
 </p>
 
-<div align="center">
+<p align="center">
+  I like building small projects to see how things actually work,<br/>
+  like deploying an app with CI/CD, setting up a VPN, or running containers on a server.<br/>
+  I'm still learning, still making mistakes, and enjoying the process.
+</p>
 
-```yaml
-defris:
-  role:      Aspiring DevOps & Network Engineer
-  education: D3 Computer Technology @ Institut Teknologi Del (2024 - Present)
-  org:       BEM IT Del · Facilities & Infrastructure Department
-  strengths: [CI/CD automation, Linux servers, VPN & firewall, Container orchestration]
-  mindset:   "Learn. Build. Automate. Improve."
-```
-
-</div>
+<p align="center">
+  <sub>Outside of class, I'm a member of the Facilities and Infrastructure Department at BEM IT Del.</sub>
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1120,50:2563EB,100:0B1120&height=2" width="100%" alt="" />
 
@@ -155,15 +152,7 @@ flowchart LR
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1120,50:2563EB,100:0B1120&height=2" width="100%" alt="" />
 
 <!-- ═══════════════════════ EXPERIENCE & TRAINING ═══════════════════════ -->
-<h2 align="center">◆ &nbsp;05 / EXPERIENCE & TRAINING&nbsp; ◆</h2>
-
-<p align="center"><b>🏛️ &nbsp;ORGANIZATION</b></p>
-<p align="center">
-  <b>BEM IT Del</b> (Student Executive Board)<br/>
-  <sub>Member · Facilities and Infrastructure Department</sub>
-</p>
-
-<p align="center"><b>🎓 &nbsp;SELECTED TRAINING</b></p>
+<h2 align="center">◆ &nbsp;05 / TRAINING&nbsp; ◆</h2>
 
 <table align="center">
   <tr>
@@ -204,19 +193,10 @@ flowchart LR
 <h2 align="center">◆ &nbsp;06 / GITHUB ACTIVITY&nbsp; ◆</h2>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=deefrissdoloks&show_icons=true&hide_border=true&bg_color=0B1120&title_color=60A5FA&text_color=CBD5E1&icon_color=38BDF8" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deefrissdoloks&layout=compact&hide_border=true&bg_color=0B1120&title_color=60A5FA&text_color=CBD5E1" alt="Top languages" />
+  <img height="170" src="https://streak-stats.demolab.com?user=deefrissdoloks&hide_border=true&background=0B1120&ring=60A5FA&fire=38BDF8&currStreakLabel=60A5FA&currStreakNum=E2E8F0&sideLabels=CBD5E1&sideNums=E2E8F0&dates=94A3B8" alt="GitHub streak" />
 </p>
 
-<p align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=deefrissdoloks&hide_border=true&background=0B1120&ring=60A5FA&fire=38BDF8&currStreakLabel=60A5FA&currStreakNum=E2E8F0&sideLabels=CBD5E1&sideNums=E2E8F0&dates=94A3B8" alt="Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=deefrissdoloks&bg_color=0B1120&color=60A5FA&line=2563EB&point=E2E8F0&area=true&area_color=2563EB&hide_border=true" width="100%" alt="Contribution graph" />
-</p>
-
-<!-- Snake animation: aktifkan setelah menambahkan workflow snake.yml (file terpisah)
+<!-- Snake animation: aktifkan setelah menambahkan workflow snake.yml dan menjalankannya sekali
 <p align="center">
   <img src="https://raw.githubusercontent.com/deefrissdoloks/deefrissdoloks/output/github-snake-dark.svg" width="100%" alt="Contribution snake" />
 </p>
@@ -245,5 +225,5 @@ flowchart LR
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:172554,100:2563EB&height=120&section=footer&animation=twinkling" width="100%" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:172554,100:2563EB&height=120&section=footer" width="100%" alt="Footer" />
 </p>
