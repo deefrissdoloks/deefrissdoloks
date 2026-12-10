@@ -1,6 +1,6 @@
 <!-- ═══════════════════════ HERO ═══════════════════════ -->
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Defris Doloksaribu - DevOps and Computer Networking" />
+  <img src="./banner.svg" width="100%" alt="Defris Doloksaribu - DevOps and Computer Networking" />
 </p>
 
 <p align="center">
@@ -289,5 +289,5 @@ flowchart LR
 </p>
 
 <p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="" />
+  <img src="./footer.svg" width="100%" alt="" />
 </p>
