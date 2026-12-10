@@ -1,6 +1,6 @@
 <!-- ═══════════════════════ HERO ═══════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:172554,100:2563EB&height=260&section=header&text=Defris%20Doloksaribu&fontSize=52&fontColor=E2E8F0&fontAlignY=38&desc=DevOps%20%C2%B7%20Computer%20Networking&descSize=18&descColor=93C5FD&descAlignY=58&animation=fadeIn" width="100%" alt="Defris Doloksaribu" />
+  <img src="./assets/banner.svg" width="100%" alt="Defris Doloksaribu - DevOps and Computer Networking" />
 </p>
 
 <p align="center">
@@ -38,13 +38,54 @@
 </p>
 
 <p align="center">
+  This GitHub is my learning portfolio. It documents my hands-on practice in<br/>
+  <b>DevOps Engineering</b>, <b>Network Engineering</b>, <b>System Administration</b>, and <b>Infrastructure Automation</b>.
+</p>
+
+<p align="center">
   <sub>Outside of class, I'm a member of the Facilities and Infrastructure Department at BEM IT Del.</sub>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1120,50:2563EB,100:0B1120&height=2" width="100%" alt="" />
 
+<!-- ═══════════════════════ WHAT I WORK ON ═══════════════════════ -->
+<h2 align="center">◆ &nbsp;02 / WHAT I WORK ON&nbsp; ◆</h2>
+
+<table align="center">
+  <tr>
+    <td width="30%" valign="top"><b>⚡ DevOps Engineering & Automation</b></td>
+    <td valign="top">CI/CD pipelines, automated testing, container image builds, and app deployment using GitHub Actions, Docker, FastAPI, and Ubuntu Server.</td>
+  </tr>
+  <tr>
+    <td valign="top"><b>🐧 Linux & System Administration</b></td>
+    <td valign="top">Linux and Ubuntu server administration, service management, environment setup, and troubleshooting.</td>
+  </tr>
+  <tr>
+    <td valign="top"><b>🐳 Containerization & Orchestration</b></td>
+    <td valign="top">Multi-container apps with Docker and Docker Compose. Kubernetes practice in self-healing, rolling updates, rollback, and Horizontal Pod Autoscaling.</td>
+  </tr>
+  <tr>
+    <td valign="top"><b>🔐 Networking & Infrastructure Security</b></td>
+    <td valign="top">TCP/IP, DNS, WireGuard VPN, SSH, firewall, and iptables, including testing access restrictions between services.</td>
+  </tr>
+  <tr>
+    <td valign="top"><b>📊 Infrastructure Monitoring</b></td>
+    <td valign="top">Monitoring containers and infrastructure with Prometheus, Grafana, and cAdvisor to watch resource usage and service health.</td>
+  </tr>
+  <tr>
+    <td valign="top"><b>🧩 Application Development & Microservices</b></td>
+    <td valign="top">Building with Python, FastAPI, JavaScript, and PostgreSQL, including a microservices system for ordering and inventory.</td>
+  </tr>
+  <tr>
+    <td valign="top"><b>🧪 Infrastructure Platform & Practical Labs</b></td>
+    <td valign="top">Documenting experiments with OpenStack, server virtualization, and IT environment configuration and testing.</td>
+  </tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1120,50:2563EB,100:0B1120&height=2" width="100%" alt="" />
+
 <!-- ═══════════════════════ TECH STACK ═══════════════════════ -->
-<h2 align="center">◆ &nbsp;02 / TECH STACK&nbsp; ◆</h2>
+<h2 align="center">◆ &nbsp;03 / TECH STACK&nbsp; ◆</h2>
 
 <p align="center"><b>⚙️ &nbsp;CI/CD & SYSTEMS</b></p>
 <p align="center">
@@ -53,28 +94,29 @@
 
 <p align="center"><b>📡 &nbsp;MONITORING & APPLICATIONS</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=prometheus,grafana,python,fastapi,postgres,nginx,bash&theme=dark" alt="Monitoring and applications" />
+  <img src="https://skillicons.dev/icons?i=prometheus,grafana,python,fastapi,js,postgres,nginx,bash&theme=dark" alt="Monitoring and applications" />
 </p>
 
 <p align="center"><b>🌐 &nbsp;NETWORKING</b></p>
 <p align="center">
   <img src="https://img.shields.io/badge/TCP%2FIP-172554?style=for-the-badge&labelColor=0B1120&color=2563EB" />
+  <img src="https://img.shields.io/badge/DNS-172554?style=for-the-badge&labelColor=0B1120&color=2563EB" />
   <img src="https://img.shields.io/badge/WireGuard-172554?style=for-the-badge&logo=wireguard&logoColor=white&labelColor=0B1120&color=2563EB" />
   <img src="https://img.shields.io/badge/SSH-172554?style=for-the-badge&labelColor=0B1120&color=2563EB" />
+  <img src="https://img.shields.io/badge/Firewall-172554?style=for-the-badge&labelColor=0B1120&color=2563EB" />
   <img src="https://img.shields.io/badge/iptables-172554?style=for-the-badge&labelColor=0B1120&color=2563EB" />
   <img src="https://img.shields.io/badge/Tailscale-172554?style=for-the-badge&logo=tailscale&logoColor=white&labelColor=0B1120&color=2563EB" />
-  <img src="https://img.shields.io/badge/Connectivity_Testing-172554?style=for-the-badge&labelColor=0B1120&color=2563EB" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1120,50:2563EB,100:0B1120&height=2" width="100%" alt="" />
 
-<!-- ═══════════════════════ PROJECTS ═══════════════════════ -->
-<h2 align="center">◆ &nbsp;03 / SELECTED PROJECTS&nbsp; ◆</h2>
+<!-- ═══════════════════════ FEATURED PROJECTS ═══════════════════════ -->
+<h2 align="center">◆ &nbsp;04 / FEATURED REPOSITORIES&nbsp; ◆</h2>
 
 <table align="center">
   <tr>
     <td width="50%" valign="top">
-      <h3>⚡ DevOps Deployment Pipeline</h3>
+      <h3>⚡ Infrastructure Automation Platform</h3>
       <sub><code>GitHub Actions · Docker · FastAPI · Ubuntu Server · Tailscale</code></sub>
       <ul>
         <li>Automated tests, Docker image builds, and FastAPI deployment to Ubuntu Server on every push to <code>main</code>.</li>
@@ -82,7 +124,7 @@
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>🔐 WireGuard VPN & Docker Access Lab</h3>
+      <h3>🔐 WireGuard VPN Monitoring</h3>
       <sub><code>Ubuntu Server · VMware · WireGuard · Docker · SSH · iptables</code></sub>
       <ul>
         <li>Built a WireGuard tunnel from Windows to an Ubuntu VM, tested with ping and SSH.</li>
@@ -92,7 +134,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🐳 Docker Multi-Container Inventory Platform</h3>
+      <h3>🐳 Docker Multi-Container Platform</h3>
       <sub><code>Docker Compose · FastAPI · PostgreSQL · Nginx · Prometheus · Grafana</code></sub>
       <ul>
         <li>Ran a FastAPI inventory API with PostgreSQL and Nginx using Docker Compose; verified DB connectivity via health check.</li>
@@ -105,6 +147,22 @@
       <ul>
         <li>Tested pod replacement and rollback after a failed readiness check in a local kind cluster.</li>
         <li>In a 180-second test, <b>26,717 requests succeeded</b> and replicas scaled <b>2 → 4 → 2</b>.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛡️ SecureCode Pipeline Guard</h3>
+      <sub><code>CI/CD · DevSecOps · Security</code></sub>
+      <ul>
+        <li>Automated security checks inside a DevSecOps pipeline.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🍽️ Restaurant Microservices System</h3>
+      <sub><code>Microservices · Ordering · Inventory</code></sub>
+      <ul>
+        <li>A microservices-based system for managing restaurant orders and inventory.</li>
       </ul>
     </td>
   </tr>
@@ -140,7 +198,7 @@ flowchart LR
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1120,50:2563EB,100:0B1120&height=2" width="100%" alt="" />
 
 <!-- ═══════════════════════ RESULTS ═══════════════════════ -->
-<h2 align="center">◆ &nbsp;04 / RESULTS IN NUMBERS&nbsp; ◆</h2>
+<h2 align="center">◆ &nbsp;05 / RESULTS IN NUMBERS&nbsp; ◆</h2>
 
 <p align="center">
   <img src="https://img.shields.io/badge/26%2C717-Requests_Succeeded-2563EB?style=for-the-badge&labelColor=0B1120" />
@@ -151,8 +209,8 @@ flowchart LR
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1120,50:2563EB,100:0B1120&height=2" width="100%" alt="" />
 
-<!-- ═══════════════════════ EXPERIENCE & TRAINING ═══════════════════════ -->
-<h2 align="center">◆ &nbsp;05 / TRAINING&nbsp; ◆</h2>
+<!-- ═══════════════════════ TRAINING ═══════════════════════ -->
+<h2 align="center">◆ &nbsp;06 / TRAINING&nbsp; ◆</h2>
 
 <table align="center">
   <tr>
@@ -190,7 +248,7 @@ flowchart LR
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1120,50:2563EB,100:0B1120&height=2" width="100%" alt="" />
 
 <!-- ═══════════════════════ GITHUB ACTIVITY ═══════════════════════ -->
-<h2 align="center">◆ &nbsp;06 / GITHUB ACTIVITY&nbsp; ◆</h2>
+<h2 align="center">◆ &nbsp;07 / GITHUB ACTIVITY&nbsp; ◆</h2>
 
 <p align="center">
   <img height="170" src="https://streak-stats.demolab.com?user=deefrissdoloks&hide_border=true&background=0B1120&ring=60A5FA&fire=38BDF8&currStreakLabel=60A5FA&currStreakNum=E2E8F0&sideLabels=CBD5E1&sideNums=E2E8F0&dates=94A3B8" alt="GitHub streak" />
@@ -204,18 +262,24 @@ flowchart LR
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1120,50:2563EB,100:0B1120&height=2" width="100%" alt="" />
 
-<!-- ═══════════════════════ CONNECT ═══════════════════════ -->
-<h2 align="center">◆ &nbsp;07 / CONNECT&nbsp; ◆</h2>
+<!-- ═══════════════════════ GOAL & CONNECT ═══════════════════════ -->
+<h2 align="center">◆ &nbsp;08 / GOAL & CONNECT&nbsp; ◆</h2>
+
+<p align="center">
+  This portfolio shows my learning through hands-on implementation, testing,<br/>
+  problem solving, and documentation.<br/><br/>
+  My goal is to build IT infrastructure that is <b>reliable</b>, <b>secure</b>, <b>automated</b>,<br/>
+  <b>scalable</b>, and <b>maintainable</b>, and to grow into a <b>DevOps Engineer</b> or <b>Network Engineer</b>.
+</p>
 
 <p align="center">
   <a href="https://github.com/deefrissdoloks">
     <img src="https://img.shields.io/badge/GitHub-deefrissdoloks-0B1120?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="mailto:defrisdoloksaribu@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&to=defrisdoloksaribu@gmail.com&su=Hello%20Defris">
     <img src="https://img.shields.io/badge/Email-defrisdoloksaribu@gmail.com-172554?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <!-- Ganti USERNAME dengan username LinkedIn kamu -->
-  <a href="https://www.linkedin.com/in/USERNAME">
+  <a href="https://www.linkedin.com/in/defris-doloksaribu-6a70a2401/">
     <img src="https://img.shields.io/badge/LinkedIn-Defris_Doloksaribu-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
@@ -225,5 +289,5 @@ flowchart LR
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:172554,100:2563EB&height=120&section=footer" width="100%" alt="Footer" />
+  <img src="./assets/footer.svg" width="100%" alt="" />
 </p>
