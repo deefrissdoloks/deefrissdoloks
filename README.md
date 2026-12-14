@@ -1,44 +1,57 @@
-<div align="center">
+<h1 align="center">Defris Doloksaribu</h1>
+<p align="center">
+  <b>DevOps Engineering · Network Engineering · IoT & Mobile</b><br>
+  D3 Computer Technology Student · Institut Teknologi Del
+</p>
 
-<img src="assets/banner.svg" alt="Defris Doloksaribu — DevOps, Network Engineering, IoT and Mobile" width="100%">
+<p align="center">
+  I build and connect systems — from automated deployments and network infrastructure<br>
+  to connected devices and practical IoT projects.
+</p>
 
-<br>
-
-D3 Computer Technology student at **Institut Teknologi Del**.<br>
-I build and connect systems: pipelines, networks, and connected devices.
-
-<br>
-
-<a href="https://deefrissdoloks.github.io/"><img src="assets/portfolio-button.svg" alt="Open my portfolio" width="320"></a>
-
-<br><br>
-
-![Docker](https://img.shields.io/badge/Docker-0b1422?style=flat-square&logo=docker&logoColor=3fd7ff)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-0b1422?style=flat-square&logo=kubernetes&logoColor=9b8cff)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0b1422?style=flat-square&logo=githubactions&logoColor=4cf0b2)
-![Linux](https://img.shields.io/badge/Linux-0b1422?style=flat-square&logo=linux&logoColor=ffb547)
-![WireGuard](https://img.shields.io/badge/WireGuard-0b1422?style=flat-square&logo=wireguard&logoColor=ff6fd0)
-![Grafana](https://img.shields.io/badge/Grafana-0b1422?style=flat-square&logo=grafana&logoColor=ff8a4c)
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/DEVOPS-2563EB?style=flat-square&labelColor=0B1120" alt="DevOps">
+  <img src="https://img.shields.io/badge/NETWORKING-0891B2?style=flat-square&labelColor=0B1120" alt="Networking">
+  <img src="https://img.shields.io/badge/IOT_%26_MOBILE-0D9488?style=flat-square&labelColor=0B1120" alt="IoT and Mobile">
+</p>
 
 ---
 
-### Selected work
+### Selected Projects
 
-| Project | What it does |
+| Project | Focus |
 |---|---|
-| [Infrastructure Automation Platform](https://github.com/deefrissdoloks/infrastructure-automation-platform) | CI/CD pipeline: GitHub Actions → Docker → Ubuntu Server |
-| [Docker Multi-Container Platform](https://github.com/deefrissdoloks/docker-multi-container-platform) | Nginx + FastAPI + PostgreSQL with Docker Compose |
-| [Kubernetes Resilience Lab](https://github.com/deefrissdoloks/kubernetes-resilience-lab) | Autoscaling (HPA) and self-healing experiments |
-| [WireGuard VPN Monitoring](https://github.com/deefrissdoloks/wireguard-vpn-monitoring) | Encrypted tunnel between Windows and Ubuntu |
-| [OpenStack DevStack](https://github.com/deefrissdoloks/openstack-devstack) | OpenStack on Ubuntu Server 24.04, documented step by step |
-| [SecureCode Pipeline Guard](https://github.com/deefrissdoloks/securecode-pipeline-guard) | SAST, dependency audit and secret scanning in CI |
+| [Infrastructure Automation Platform](https://github.com/deefrissdoloks/infrastructure-automation-platform) | CI/CD · Automation |
+| [Docker Multi-Container Platform](https://github.com/deefrissdoloks/docker-multi-container-platform) | Docker · FastAPI · PostgreSQL |
+| [Kubernetes Resilience Lab](https://github.com/deefrissdoloks/kubernetes-resilience-lab) | Kubernetes · Reliability |
+| [WireGuard VPN Monitoring](https://github.com/deefrissdoloks/wireguard-vpn-monitoring) | VPN · Network Security |
+| [OpenStack DevStack](https://github.com/deefrissdoloks/openstack-devstack) | Infrastructure Lab |
+| [SecureCode Pipeline Guard](https://github.com/deefrissdoloks/securecode-pipeline-guard) | DevSecOps · CI Security |
 
-<div align="center">
+<p align="center">
+  <a href="https://github.com/deefrissdoloks?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_all_repositories-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories">
+  </a>
+</p>
 
-<br>
+---
 
-Open to internships and collaboration &nbsp;·&nbsp; [Portfolio](https://deefrissdoloks.github.io/) &nbsp;·&nbsp; [Email](mailto:defrisdoloksaribu@gmail.com)
+### Tech Stack
 
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,kubernetes,githubactions,python,bash,nginx,postgres,grafana,prometheus,git&theme=dark" alt="Technology stack">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/TCP%2FIP-1E40AF?style=flat-square&labelColor=0B1120" alt="TCP/IP">
+  <img src="https://img.shields.io/badge/WireGuard-1D4ED8?style=flat-square&labelColor=0B1120" alt="WireGuard">
+  <img src="https://img.shields.io/badge/IoT-0F766E?style=flat-square&labelColor=0B1120" alt="IoT">
+</p>
+
+---
+
+<p align="center">
+  <b>Open to internship opportunities and collaboration.</b><br>
+  <a href="mailto:defrisdoloksaribu@gmail.com">Email</a> ·
+  <a href="https://github.com/deefrissdoloks">GitHub</a>
+</p>
