@@ -29,8 +29,8 @@
 | [SecureCode Pipeline Guard](https://github.com/deefrissdoloks/securecode-pipeline-guard) | DevSecOps · CI Security |
 
 <p align="center">
-  <a href="https://github.com/deefrissdoloks?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_all_repositories-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories">
+  <a href="https://deefrissdoloks.github.io/defris-dolokaribu-portfolio/" target="_blank">
+    <img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-Visit%20Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
 </p>
 
